@@ -1,0 +1,35 @@
+deep_gemm/mega/sm90_fp8_fp4.py
+  s_5595362b61c387::t_7c84cbdfc93634 183
+sgl_deep_gemm/tests/test_sm90_fp8_nvfp4.py
+  s_5595362b61c387::t_efe5eddfd2aafe 126-127
+sgl_deep_gemm/tests/test_sm90_nvfp4_weights.py
+  s_5595362b61c387::t_efe5eddfd2aafe 46-64
+deep_gemm/include/deep_gemm/impls/sm90_fp8_fp4_mega_moe.cuh
+  s_5595362b61c387::t_7c84cbdfc93634 170,503-506,2078-2086,3785-3786,3790-3807
+csrc/jit_kernels/impls/sm90_fp8_fp4_mega_moe.hpp
+  s_5595362b61c387::t_7c84cbdfc93634 267
+csrc/apis/sm90_fp8_fp4_mega.hpp
+  s_5595362b61c387::t_7c84cbdfc93634 303
+csrc/jit_kernels/heuristics/sm90_fp8_fp4_mega_moe.hpp
+  s_5595362b61c387::t_7c84cbdfc93634 351,357-358,599,609,620
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b438fb900adee139b81507caff3b5dcbfc8c8198",
+  "prompts": {},
+  "sessions": {
+    "s_5595362b61c387": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab21-7ca2-7ad1-9a44-d49a986505f3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7c84cbdfc93634": 20,
+    "t_efe5eddfd2aafe": 20
+  }
+}

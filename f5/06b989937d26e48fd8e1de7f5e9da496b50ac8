@@ -1,0 +1,73 @@
+deep_gemm/mega/sm90_fp8_fp4.py
+  s_5595362b61c387::t_0c7a2738f9b8d5 186-187
+  s_5595362b61c387::t_7c84cbdfc93634 183
+  s_5595362b61c387::t_369f3e859fa2ad 184-185
+csrc/jit_kernels/heuristics/sm90_fp8_fp4_mega_moe.hpp
+  s_5595362b61c387::t_839fcf5da65b8b 499-500,555-557
+  s_5595362b61c387::t_c2c0a3a26ab368 5,561-562,567,574,579-581,583-584
+  s_5595362b61c387::t_a4cc9b9d24608c 553-554,558-559,563-566,568-572,575-578,585-586,875
+  s_5595362b61c387::t_e7bb77654805fc 22,52,54,56,59,525-526,560,573,582,587-593,595,634-636,640,756-757,833-838,844-855,857-865,867-873
+  s_5595362b61c387::t_7de9d99421af39 758
+  s_5595362b61c387::t_5bff8a86e249b2 340-341,349,352,358,594,596-597,601-602,605,609,613,617,856,866
+  s_5595362b61c387::t_7c84cbdfc93634 351,356-357
+  s_5595362b61c387::t_2f593f0f7105b6 791,808,874,876
+deep_gemm/include/deep_gemm/impls/sm90_fp8_fp4_mega_moe.cuh
+  s_5595362b61c387::t_5bff8a86e249b2 2104,2159-2160,2179-2180,2245-2246,3774-3775,3785,3789
+  s_5595362b61c387::t_0c7a2738f9b8d5 1905-1909
+  s_5595362b61c387::t_839fcf5da65b8b 39,551-552
+  s_5595362b61c387::t_7c84cbdfc93634 170,498-501,2073-2081,3768-3769,3773,3776-3784,3786-3788,3790-3791
+  s_5595362b61c387::t_5a34a0c40da193 174,1910-1911
+csrc/jit_kernels/impls/sm90_fp8_fp4_mega_moe.hpp
+  s_5595362b61c387::t_7c84cbdfc93634 267
+  s_5595362b61c387::t_e7bb77654805fc 282-284,286
+  s_5595362b61c387::t_0c7a2738f9b8d5 84,337
+  s_5595362b61c387::t_12614c4fafdeaf 287-298
+  s_5595362b61c387::t_5bff8a86e249b2 268,285,299,477-478
+  s_5595362b61c387::t_a4cc9b9d24608c 389
+  s_5595362b61c387::t_839fcf5da65b8b 388
+csrc/apis/sm90_fp8_fp4_mega.hpp
+  s_5595362b61c387::t_c2c0a3a26ab368 33,163
+  s_5595362b61c387::t_7c84cbdfc93634 309
+sgl_deep_gemm/run_tests.sh
+  s_5595362b61c387::t_40c020c4a6c9ff 368-372,375-377
+sgl_deep_gemm/tests/test_sm90_fp8_fp4_config.py
+  s_5595362b61c387::t_e7bb77654805fc 72-92
+sgl_deep_gemm/README.md
+  s_5595362b61c387::t_40c020c4a6c9ff 40
+deep_gemm/include/deep_gemm/layout/sm90_fp8_fp4_mega_moe.cuh
+  s_5595362b61c387::t_a4cc9b9d24608c 52-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f506b989937d26e48fd8e1de7f5e9da496b50ac8",
+  "prompts": {},
+  "sessions": {
+    "s_5595362b61c387": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab21-7ca2-7ad1-9a44-d49a986505f3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_0c7a2738f9b8d5": 30,
+    "t_12614c4fafdeaf": 27,
+    "t_369f3e859fa2ad": 26,
+    "t_3bb392ff5ddfe5": 27,
+    "t_40c020c4a6c9ff": 26,
+    "t_4ca18a63e5e500": 5,
+    "t_5a34a0c40da193": 5,
+    "t_5bff8a86e249b2": 30,
+    "t_653f291dd019cc": 27,
+    "t_6c9a8ed8365570": 5,
+    "t_7c84cbdfc93634": 20,
+    "t_839fcf5da65b8b": 26,
+    "t_a4cc9b9d24608c": 26,
+    "t_ad95570683a4c5": 5,
+    "t_c2c0a3a26ab368": 26,
+    "t_e7bb77654805fc": 30
+  }
+}

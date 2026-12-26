@@ -1,0 +1,16 @@
+csrc/jit_kernels/heuristics/sm90_fp8_fp4_mega_moe.hpp
+  h_5216b9323dc11c 517,519
+deep_gemm/include/deep_gemm/impls/sm90_fp8_fp4_mega_moe.cuh
+  h_5216b9323dc11c 36-37,45,591-601,607,638,1919-1920,2635-2638
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "840a7cb132aa3be7194b92bf2c2c7a5345482478",
+  "prompts": {},
+  "humans": {
+    "h_5216b9323dc11c": {
+      "author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    }
+  }
+}

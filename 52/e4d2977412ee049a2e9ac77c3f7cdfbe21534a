@@ -1,0 +1,54 @@
+sgl_deep_gemm/tests/test_sm90_fp8_nvfp4.py
+  s_5595362b61c387::t_7de9d99421af39 1-277
+sgl_deep_gemm/README.md
+  s_5595362b61c387::t_7de9d99421af39 34,38
+  s_5595362b61c387::t_9f7e953efb3c7f 39
+deep_gemm/include/deep_gemm/impls/sm90_fp8_fp4_mega_moe.cuh
+  s_5595362b61c387::t_7de9d99421af39 17,114-116,145,172-173,410,429,439,442,444-448,457,459,471-472,487,491,496-498,628,752,772,842,853,1542,1559-1560,1563-1564,1634,1756-1757,1830,1836,1848,1867-1889,1891-1892,2002-2003,2026,2133,2582,2893-2920,3062-3086,3681,3688,4017,4155,4633,4707,5014
+sgl_deep_gemm/tests/test_sm90_nvfp4_weights.py
+  s_5595362b61c387::t_7de9d99421af39 1-129
+csrc/torch_library_api.cpp
+  s_5595362b61c387::t_7de9d99421af39 836,844-858,1032-1036,1059
+deep_gemm/include/deep_gemm/common/sm90_nvfp4_decode.cuh
+  s_5595362b61c387::t_7de9d99421af39 1-210
+sgl_deep_gemm/__init__.py
+  s_5595362b61c387::t_7de9d99421af39 352,355
+sgl_deep_gemm/run_tests.sh
+  s_5595362b61c387::t_7de9d99421af39 173,265-266,343,364-372
+deep_gemm/mega/nvfp4.py
+  s_5595362b61c387::t_7de9d99421af39 1-178
+deep_gemm/mega/__init__.py
+  s_5595362b61c387::t_7de9d99421af39 21,26
+csrc/apis/sm90_fp8_fp4_mega.hpp
+  s_5595362b61c387::t_7de9d99421af39 298-301,319-320,326,328,332-334,336,346-347,368,370-371,373,377-378,386-389,400-402,404-405,434
+deep_gemm/mega/sm90_fp8_fp4.py
+  s_5595362b61c387::t_7de9d99421af39 23-26,155-195
+  s_5595362b61c387::t_dd5748f0a9ef20 196-198
+csrc/jit_kernels/impls/sm90_fp8_fp4_mega_moe.hpp
+  s_5595362b61c387::t_7de9d99421af39 26,29-30,76,138,178,184-185,195,248-249,252-253,255-257,275,278,284,343,380,471,476-480
+csrc/jit_kernels/heuristics/sm90_fp8_fp4_mega_moe.hpp
+  s_5595362b61c387::t_7de9d99421af39 51-52,65,88-89,348-350,352-353,355-356,475,477-478,494-499,542-543,560-569,572-575,579,581,584,586,593,608,732-734,799,805-806,812,814
+sgl_deep_gemm/tests/test_sm90_nvfp4_decode.py
+  s_5595362b61c387::t_7de9d99421af39 1-88
+sgl_deep_gemm/tests/sm90_nvfp4_decode_test.cu
+  s_5595362b61c387::t_7de9d99421af39 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "52e4d2977412ee049a2e9ac77c3f7cdfbe21534a",
+  "prompts": {},
+  "sessions": {
+    "s_5595362b61c387": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab21-7ca2-7ad1-9a44-d49a986505f3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7de9d99421af39": 15
+  }
+}

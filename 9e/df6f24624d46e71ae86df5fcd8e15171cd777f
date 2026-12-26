@@ -1,0 +1,26 @@
+deep_gemm/include/deep_gemm/impls/sm90_fp8_fp4_mega_moe.cuh
+  s_5595362b61c387::t_ee72e329236109 33-49,2611,2618,2623-2633,2964-2970,2972-2993,3115-3132
+sgl_deep_gemm/run_tests.sh
+  s_5595362b61c387::t_af1041381ad8d5 372
+sgl_deep_gemm/tests/test_sm90_fp8_nvfp4.py
+  s_5595362b61c387::t_915cb266af07a6 122-131,269-270,279-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9edf6f24624d46e71ae86df5fcd8e15171cd777f",
+  "prompts": {},
+  "sessions": {
+    "s_5595362b61c387": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab21-7ca2-7ad1-9a44-d49a986505f3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ee72e329236109": 16
+  }
+}

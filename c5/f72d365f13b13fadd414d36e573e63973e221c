@@ -1,0 +1,22 @@
+sgl_deep_gemm/__init__.py
+  s_5595362b61c387::t_a4228d746507cc 531-533,537
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c5f72d365f13b13fadd414d36e573e63973e221c",
+  "prompts": {},
+  "sessions": {
+    "s_5595362b61c387": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab21-7ca2-7ad1-9a44-d49a986505f3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a4228d746507cc": 20
+  }
+}

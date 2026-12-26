@@ -1,0 +1,22 @@
+csrc/jit_kernels/heuristics/sm90_fp8_fp4_mega_moe.hpp
+  s_5595362b61c387::t_0c4b5c376eeb38 560-562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "648935403f8cfbddb4209a85833c57b7eb277bb7",
+  "prompts": {},
+  "sessions": {
+    "s_5595362b61c387": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab21-7ca2-7ad1-9a44-d49a986505f3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_70d691e455aa43": 15
+  }
+}
